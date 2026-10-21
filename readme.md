@@ -122,4 +122,4 @@ npm run dev
 
 - **Portfolio:** [rajnishsystems.in](https://rajnishsystems.in)
 - **GitHub:** [@Rajnish-chauhan](https://github.com)
-- **LinkedIn:** [linkedin.com/in/rajnish-chauhan](https://linkedin.com)
+- **LinkedIn:** [linkedin.com/in/rajnishchauhandeveloper](https://linkedin.com)
