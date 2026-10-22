@@ -121,5 +121,5 @@ npm run dev
 *Backend Software Engineer | Java 21, Spring Boot, Microservices, Cloud Infrastructure*
 
 - **Portfolio:** [rajnishsystems.in](https://rajnishsystems.in)
-- **GitHub:** [@Rajnish-chauhan](https://github.com)
-- **LinkedIn:** [linkedin.com/in/rajnishchauhandeveloper](https://linkedin.com)
+- **GitHub:** [@Rajnish-chauhan](https://github.com/Rajnish-chauhan)
+- **LinkedIn:** [linkedin.com/in/rajnishchauhandeveloper](https://linkedin.com/in/rajnishchauhandeveloper)
